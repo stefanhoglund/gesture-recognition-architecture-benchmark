@@ -1,0 +1,10 @@
+{
+  "best_val_macroF1": 0.6243082607471466,
+  "train_macroF1": 0.97050768184277,
+  "val_macroF1": 0.6243082607471466,
+  "test_macroF1": 0.5349869072348414,
+  "model": "BiLSTM",
+  "hidden": 512,
+  "layers": 3,
+  "dropout": 0.4
+}

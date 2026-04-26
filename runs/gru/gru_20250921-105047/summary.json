@@ -1,0 +1,10 @@
+{
+  "best_val_macroF1": 0.1318965444484192,
+  "train_macroF1": 0.2182336654924412,
+  "val_macroF1": 0.1318965444484192,
+  "test_macroF1": 0.17148551363072187,
+  "model": "GRU",
+  "hidden": 128,
+  "layers": 2,
+  "dropout": 0.3
+}

@@ -1,0 +1,10 @@
+{
+  "best_val_macroF1": 0.6104158379726866,
+  "train_macroF1": 0.8762107952754904,
+  "val_macroF1": 0.6104158379726866,
+  "test_macroF1": 0.5666756533720607,
+  "model": "LSTM",
+  "hidden": 512,
+  "layers": 2,
+  "dropout": 0.4
+}

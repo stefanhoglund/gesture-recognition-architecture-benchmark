@@ -1,0 +1,23 @@
+{
+  "manifest_csv": "combined_manifest.csv",
+  "class_map_json": "class_mapping.json",
+  "file_root": ".",
+  "model": "RNN",
+  "in_dim": 60,
+  "hidden": 128,
+  "layers": 2,
+  "dropout": 0.4,
+  "batch_size": 32,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "epochs": 60,
+  "patience": 20,
+  "val_subjects": [
+    "pradeep"
+  ],
+  "test_subjects": [
+    "rajat",
+    "shewta"
+  ],
+  "outdir": "runs/RNN"
+}

@@ -1,0 +1,10 @@
+{
+  "best_val_macroF1": 0.5827336179173572,
+  "train_macroF1": 0.8513996077179244,
+  "val_macroF1": 0.5827336179173572,
+  "test_macroF1": 0.4711982646384388,
+  "model": "RNN",
+  "hidden": 128,
+  "layers": 2,
+  "dropout": 0.4
+}

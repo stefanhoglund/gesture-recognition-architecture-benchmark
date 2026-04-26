@@ -1,0 +1,23 @@
+{
+  "manifest_csv": "combined_manifest.csv",
+  "class_map_json": "class_mapping.json",
+  "file_root": ".",
+  "model": "GRU",
+  "in_dim": 60,
+  "hidden": 128,
+  "layers": 2,
+  "dropout": 0.3,
+  "batch_size": 64,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "epochs": 10,
+  "patience": 10,
+  "val_subjects": [
+    "pradeep"
+  ],
+  "test_subjects": [
+    "rajat",
+    "shewta"
+  ],
+  "outdir": "runs/gru"
+}
